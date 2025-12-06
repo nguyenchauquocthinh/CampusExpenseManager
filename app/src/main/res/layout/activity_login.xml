@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFE8F1"
+    android:padding="26dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 🌍 LANGUAGE SWITCH -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/btnLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lang_switch"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#AD1457"
+                android:padding="6dp"
+                android:background="#FFFFFF"
+                android:elevation="3dp"/>
+        </LinearLayout>
+
+        <!-- 🌸 TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/login_title"
+            android:textStyle="bold"
+            android:textSize="32sp"
+            android:textColor="#FF5E8E"
+            android:gravity="center"
+            android:shadowColor="#FFACC7"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="18"
+            android:layout_marginBottom="36dp" />
+
+        <!-- 🌸 EMAIL -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/login_email"
+            app:hintTextColor="@color/black"
+            app:boxStrokeColor="#FF5E8E"
+            app:boxStrokeWidth="2dp"
+            app:boxBackgroundColor="#FFFFFF"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#333333"
+                android:textColorHint="#B07C8B"
+                android:padding="12dp"
+                android:inputType="textEmailAddress"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 🌸 PASSWORD -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/login_password"
+            app:endIconMode="password_toggle"
+            android:layout_marginTop="16dp"
+            app:boxStrokeColor="#FF5E8E"
+            app:boxStrokeWidth="2dp"
+            app:boxBackgroundColor="#FFFFFF"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#333333"
+                android:textColorHint="#B07C8B"
+                android:padding="12dp"
+                android:inputType="textPassword"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 🌸 REMEMBER ME -->
+        <CheckBox
+            android:id="@+id/cbRemember"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/login_remember"
+            android:textColor="#FF5E8E"
+            android:layout_marginTop="12dp"/>
+
+        <!-- 🌸 LOGIN BUTTON -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/login_button"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"
+            android:padding="16dp"
+            android:backgroundTint="#FF5E8E"
+            android:elevation="8dp"/>
+
+        <!-- 🌸 FORGOT PASSWORD -->
+        <TextView
+            android:id="@+id/btnForgot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/login_forgot"
+            android:textColor="#EC407A"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"/>
+
+        <!-- 🌸 REGISTER -->
+        <TextView
+            android:id="@+id/btnRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/login_register"
+            android:textColor="#AD1457"
+            android:layout_marginTop="12dp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+</ScrollView>

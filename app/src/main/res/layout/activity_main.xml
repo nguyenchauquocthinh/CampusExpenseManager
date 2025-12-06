@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF0F5"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- ===== HEADER (HIỂN THỊ SỐ DƯ) ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header_pink_gradient"
+        android:padding="20dp"
+        android:orientation="vertical"
+        android:elevation="4dp"
+        android:layout_marginBottom="16dp"
+        android:clipToOutline="true">
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/main_welcome"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#4A148C" />
+
+        <TextView
+            android:id="@+id/tvCurrentMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/main_month_summary"
+            android:textSize="14sp"
+            android:textColor="#4A148C" />
+
+        <!--  SỐ DƯ TRÊN HEADER  -->
+        <TextView
+            android:id="@+id/tvBalanceHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="0 đ"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#4A148C" />
+
+        <TextView
+            android:id="@+id/tvBudgetStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:padding="6dp"
+            android:background="@drawable/bg_card_pink"
+            android:text="@string/main_budget_remaining"
+            android:textSize="12sp"
+            android:textColor="#4A148C" />
+    </LinearLayout>
+
+    <!-- ====== KHỐI TỔNG THU / CHI ====== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFE4F0"
+        android:elevation="4dp"
+        android:padding="14dp"
+        android:layout_marginBottom="16dp"
+        android:clipToOutline="true"
+        android:backgroundTint="#FFE4F0"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:id="@+id/tvTotalIncome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thu vào: 0 đ"
+            android:textColor="#4A148C"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvTotalOutcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã tiêu: 0 đ"
+            android:textColor="#4A148C"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <!-- ❌ ĐÃ BỎ “Còn lại: 0 đ” theo yêu cầu -->
+    </LinearLayout>
+
+    <!-- ===== 3 NÚT CHỨC NĂNG ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:layout_marginBottom="16dp">
+
+        <!-- Thêm chi tiêu -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardAddExpense"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardCornerRadius="18dp"
+            android:elevation="3dp"
+            app:cardBackgroundColor="#FFC0CB">
+
+            <LinearLayout
+                android:id="@+id/layoutAddExpense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center_horizontal"
+                android:foreground="?attr/selectableItemBackground">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_input_add"
+                    app:tint="#4A148C" />
+
+                <TextView
+                    android:id="@+id/tvQuickAdd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/main_add_expense"
+                    android:textColor="#4A148C"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Báo cáo -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardReport"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardCornerRadius="18dp"
+            android:elevation="3dp"
+            app:cardBackgroundColor="#FFB6D9">
+
+            <LinearLayout
+                android:id="@+id/layoutReport"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center_horizontal"
+                android:foreground="?attr/selectableItemBackground">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_month"
+                    app:tint="#4A148C" />
+
+                <TextView
+                    android:id="@+id/tvQuickReport"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/main_month_report"
+                    android:textColor="#4A148C"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Cài đặt -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardSettings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardCornerRadius="18dp"
+            android:elevation="3dp"
+            app:cardBackgroundColor="#FFB6D9">
+
+            <LinearLayout
+                android:id="@+id/layoutSettings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:gravity="center_horizontal"
+                android:foreground="?attr/selectableItemBackground">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_manage"
+                    app:tint="#4A148C" />
+
+                <TextView
+                    android:id="@+id/tvQuickSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/main_settings"
+                    android:textColor="#4A148C"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+    <!-- ===== DANH SÁCH CHI TIÊU ===== -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/main_recent_expenses"
+        android:textColor="#4A148C"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <ListView
+        android:id="@+id/lvExpenses"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#FFB6D9"
+        android:dividerHeight="1.5dp"
+        android:paddingBottom="20dp" />
+
+    <!-- ===== BỘ LỌC ===== -->
+    <LinearLayout
+        android:id="@+id/filterBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="10dp"
+        android:background="#FFD9E8"
+        android:elevation="4dp"
+        android:layout_marginTop="12dp"
+        android:clipToOutline="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_label"
+            android:textColor="#4A148C"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginEnd="12dp"/>
+
+        <Spinner
+            android:id="@+id/spnFilterCategory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:background="@drawable/bg_card_pink"/>
+    </LinearLayout>
+
+</LinearLayout>

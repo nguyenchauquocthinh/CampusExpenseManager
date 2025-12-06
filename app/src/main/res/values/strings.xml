@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- APP NAME -->
+    <string name="app_name">Quản Lý Chi Tiêu Campus</string>
+
+    <!-- COMMON -->
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="update">Cập nhật</string>
+    <string name="loading">Đang tải...</string>
+    <string name="no_data">Không có dữ liệu</string>
+    <string name="ok">Đồng ý</string>
+
+    <!-- LOGIN -->
+    <string name="login">Đăng nhập</string>
+    <string name="login_title">Đăng Nhập</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Mật khẩu</string>
+    <string name="remember_me">Ghi nhớ đăng nhập</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="login_failed">Sai email hoặc mật khẩu</string>
+    <string name="register_now">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <!-- REGISTER -->
+    <string name="register">Đăng ký</string>
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="fullname">Họ và tên</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="security_question">Câu hỏi bảo mật</string>
+    <string name="security_answer">Câu trả lời</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="email_exists">Email đã tồn tại</string>
+    <string name="register_success">Đăng ký thành công!</string>
+
+    <!-- SECURITY QUESTIONS -->
+    <string name="q_pet">Tên thú cưng đầu tiên của bạn?</string>
+    <string name="q_school">Tên ngôi trường đầu tiên của bạn?</string>
+    <string name="q_city">Thành phố bạn sinh ra?</string>
+
+    <!-- FORGOT PASSWORD -->
+    <string name="forgot_title">Quên Mật Khẩu</string>
+    <string name="forgot_password_title">Quên Mật Khẩu</string>
+    <string name="enter_email">Nhập email của bạn</string>
+    <string name="check_email">Kiểm tra email</string>
+    <string name="enter_answer">Nhập câu trả lời</string>
+    <string name="answer_incorrect">Câu trả lời không đúng</string>
+    <string name="reset_password">Khôi phục mật khẩu</string>
+    <string name="new_password">Mật khẩu mới</string>
+    <string name="update_password">Cập nhật mật khẩu</string>
+    <string name="password_updated">Đã cập nhật mật khẩu</string>
+
+
+    <!-- MAIN -->
+    <string name="welcome">Xin chào</string>
+    <string name="month_total">Tháng này · Tổng chi tiêu</string>
+    <string name="recent_expenses">Chi tiêu gần đây</string>
+    <string name="quick_add">Thêm chi tiêu</string>
+    <string name="quick_report">Báo cáo tháng</string>
+    <string name="quick_settings">Cài đặt</string>
+
+    <!-- DASHBOARD -->
+
+    <string name="net_balance">Số dư thực</string>
+
+    <!-- PROFILE -->
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="profile_username">Tên người dùng</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_this_month">Tháng này</string>
+    <string name="profile_total_expense">Tổng chi tiêu</string>
+    <string name="edit_name">Sửa họ tên</string>
+    <string name="change_pass">Đổi mật khẩu</string>
+    <string name="total_all">Tổng chi tiêu</string>
+
+    <!-- CHANGE PASSWORD -->
+    <string name="change_password_title">Đổi mật khẩu</string>
+    <string name="old_password">Mật khẩu cũ</string>
+    <string name="new_password_label">Mật khẩu mới</string>
+    <string name="save_password">Lưu mật khẩu</string>
+    <string name="error_empty_fields">Vui lòng nhập đầy đủ!</string>
+    <string name="error_wrong_old_password">Mật khẩu cũ không đúng!</string>
+    <string name="error_confirm_not_match">Xác nhận mật khẩu không khớp!</string>
+    <string name="password_change_success">Đổi mật khẩu thành công!</string>
+    <string name="password_change_fail">Lỗi! Không thể đổi mật khẩu.</string>
+
+    <!-- BUDGET -->
+    <string name="budget_title">Đặt Ngân Sách Tháng</string>
+    <string name="enter_budget">Nhập ngân sách (VD: 5000000)</string>
+    <string name="save_budget">Lưu ngân sách</string>
+
+    <!-- SETTINGS -->
+    <string name="settings">Cài đặt</string>
+    <string name="settings_title">Cài đặt và Tùy chỉnh</string>
+    <string name="account">Tài khoản</string>
+    <string name="set_budget">Đặt ngân sách</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="logout_confirm">Bạn có chắc muốn đăng xuất?</string>
+    <string name="ui_interface">Giao diện</string>
+    <string name="choose_theme">Chọn chủ đề màu:</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_pink">Pink</string>
+    <string name="danger_zone">Khu vực nguy hiểm</string>
+    <string name="delete_all_desc">Xóa toàn bộ dữ liệu chi tiêu của bạn. Hành động không thể hoàn tác.</string>
+    <string name="delete_all">Xóa toàn bộ dữ liệu chi tiêu</string>
+
+    <!-- ADD / EDIT TRANSACTION -->
+    <string name="add_transaction">Thêm giao dịch</string>
+    <string name="add_title">Thêm Giao Dịch</string>
+    <string name="transaction_name">Tên giao dịch</string>
+    <string name="amount">Số tiền</string>
+    <string name="note">Ghi chú</string>
+    <string name="date">Ngày</string>
+    <string name="type">Loại</string>
+    <string name="income">Thu</string>
+    <string name="expense">Chi</string>
+    <string name="save_expense">Lưu chi tiêu</string>
+    <string name="save_income">Lưu thu nhập</string>
+    <string name="hint_expense_amount">Nhập số tiền chi ra</string>
+    <string name="hint_income_amount">Nhập số tiền thu vào</string>
+    <string name="pick_date">Chọn ngày</string>
+    <string name="date_prefix">Ngày: </string>
+
+    <!-- EDIT EXPENSE -->
+    <string name="edit_expense_title">Chỉnh sửa giao dịch</string>
+    <string name="label_name">Tên giao dịch</string>
+    <string name="label_amount">Số tiền</string>
+    <string name="label_note">Ghi chú</string>
+    <string name="label_category">Danh mục</string>
+    <string name="label_date">Ngày</string>
+    <string name="btn_pick_date">Chọn ngày</string>
+    <string name="btn_update">Cập nhật</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="msg_fill_all">Vui lòng nhập đầy đủ!</string>
+    <string name="msg_updated">Đã cập nhật!</string>
+    <string name="msg_update_failed">Cập nhật thất bại!</string>
+    <string name="msg_deleted">Đã xóa!</string>
+    <string name="msg_delete_failed">Xóa thất bại!</string>
+
+    <!-- CATEGORY (EXPENSE) -->
+    <string name="cat_food">Ăn uống</string>
+    <string name="cat_move">Di chuyển</string>
+    <string name="cat_entertain">Giải trí</string>
+    <string name="cat_shop">Mua sắm</string>
+    <string name="cat_bill">Hóa đơn</string>
+    <string name="cat_health">Y tế</string>
+    <string name="cat_study">Giáo dục</string>
+    <string name="cat_other">Khác</string>
+
+    <!-- CATEGORY (INCOME) -->
+    <string name="cat_salary">Lương</string>
+    <string name="cat_bonus">Thưởng</string>
+    <string name="cat_sale">Bán hàng</string>
+    <string name="cat_allowance">Phụ cấp</string>
+    <string name="cat_in">Tiền chuyển vào</string>
+    <string name="cat_interest">Tiền lãi</string>
+
+    <!-- REPORT -->
+    <string name="report">Báo cáo</string>
+    <string name="monthly_report">Báo cáo theo tháng</string>
+    <string name="category_summary">Chi theo danh mục</string>
+    <string name="select_month">Chọn tháng</string>
+    <string name="select_year">Chọn năm</string>
+    <string name="report_by_category">Tỷ lệ theo danh mục</string>
+    <string name="report_by_day">Chi tiêu theo ngày</string>
+    <string name="summary_loading">Đang tải dữ liệu...</string>
+
+    <!-- SUCCESS & ERROR -->
+    <string name="error_empty">Vui lòng nhập đầy đủ thông tin!</string>
+    <string name="error_invalid_amount">Số tiền không hợp lệ!</string>
+    <string name="save_success">Đã lưu thành công!</string>
+    <string name="save_fail">Lỗi! Không thể lưu.</string>
+
+    <string name="item_date">Ngày:</string>
+    <string name="item_category">Danh mục:</string>
+    <string name="item_transaction_name">Tên giao dịch</string>
+
+    <string name="settings_delete_all">Xóa toàn bộ dữ liệu chi tiêu</string>
+    <string name="settings_delete_warning">Xóa toàn bộ dữ liệu chi tiêu của bạn. Hành động không thể hoàn tác.</string>
+    <string name="settings_danger_zone">Khu vực nguy hiểm</string>
+    <string name="settings_pink">Hồng</string>
+    <string name="settings_dark">Tối</string>
+    <string name="settings_light">Sáng</string>
+    <string name="settings_choose_theme">Chọn chủ đề màu:</string>
+    <string name="settings_theme">Giao diện</string>
+    <string name="settings_logout">Đăng xuất</string>
+    <string name="settings_set_budget">Đặt ngân sách</string>
+    <string name="settings_change_password">Đổi mật khẩu</string>
+    <string name="settings_account">Tài khoản</string>
+
+    <string name="register_button">Đăng ký</string>
+
+    <string name="profile_edit_name">✏ Sửa họ tên</string>
+    <string name="profile_change_password">🔒 Đổi mật khẩu</string>
+    <string name="main_recent_expenses">Chi tiêu gần đây</string>
+    <string name="main_settings">Cài đặt</string>
+    <string name="main_month_report">Báo cáo tháng</string>
+    <string name="main_add_expense">Thêm chi tiêu</string>
+    <string name="main_budget_remaining">Còn 0 đ trong ngân sách</string>
+
+    <string name="main_welcome">Xin chào!</string>
+
+    <string name="lang_switch">EN | VI</string>
+    <string name="login_remember">Ghi nhớ đăng nhập</string>
+    <string name="login_button">Đăng Nhập</string>
+    <string name="login_forgot">Quên mật khẩu?</string>
+    <string name="login_register">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <string name="enter_email_hint">Nhập email của bạn</string>
+    <string name="answer_hint">Câu trả lời</string>
+    <string name="confirm_answer">Xác nhận</string>
+    <string name="new_password_hint">Mật khẩu mới</string>
+
+    <string name="category">Danh mục</string>
+
+    <string name="note_optional"><![CDATA[Ghi chú (không bắt buộc)]]></string>
+    <string name="update_transaction"><![CDATA[Cập nhật giao dịch]]></string>
+    <string name="delete_transaction"><![CDATA[Xóa giao dịch]]></string>
+    <string name="budget_hint"><![CDATA[Nhập ngân sách (VD: 5000000)]]></string>
+    <string name="budget_save"><![CDATA[Lưu ngân sách]]></string>
+    <string name="save_transaction"><![CDATA[Lưu giao dịch]]></string>
+
+
+    <!-- Currency -->
+    <string name="currency">đ</string>
+
+    <!-- Adapter text -->
+    <string name="no_name">(Không có tên)</string>
+    <string name="no_category">Không rõ</string>
+    <string name="no_date">--/--/----</string>
+
+    <string name="label_category_item">Danh mục: %1$s</string>
+    <string name="label_date_item">Ngày: %1$s</string>
+
+    <!-- Forgot Password -->
+    <string name="error_email_not_found">Email không tồn tại</string>
+    <string name="msg_answer_correct">Xác thực thành công! Nhập mật khẩu mới.</string>
+    <string name="msg_answer_wrong">Sai câu trả lời!</string>
+    <string name="error_need_verify_answer">Bạn cần xác thực câu trả lời trước!</string>
+    <string name="error_empty_newpass">Vui lòng nhập mật khẩu mới</string>
+    <string name="msg_change_pass_success">Đổi mật khẩu thành công!</string>
+
+    <!-- LOGIN -->
+    <string name="error_empty_login">Vui lòng nhập email và mật khẩu</string>
+    <string name="msg_login_success">Đăng nhập thành công!</string>
+    <string name="error_wrong_login">Sai email hoặc mật khẩu!</string>
+
+    <!-- Language Switch -->
+    <string name="lang_en_vi">EN | VI</string>
+    <string name="lang_vi_en">VI | EN</string>
+
+    <!-- MAIN -->
+    <string name="hello_student">Xin chào, sinh viên!</string>
+    <string name="hello_name">Xin chào, %1$s!</string>
+
+    <string name="type_expense">Chi tiêu</string>
+    <string name="type_income">Thu nhập</string>
+
+    <string name="title_choose_transaction">Chọn loại giao dịch</string>
+
+    <string name="current_month">Tháng %1$s · Tổng chi</string>
+
+    <!-- Budget -->
+    <string name="no_budget">Chưa đặt ngân sách tháng</string>
+    <string name="budget_info">Ngân sách: %,d đ • Còn lại: %,d đ\nĐã dùng: %d%%</string>
+
+    <string name="alert_budget_over">⚠ Bạn đã vượt ngân sách!</string>
+    <string name="alert_over_detail">Bạn đã chi: %,d đ\nNhưng ngân sách chỉ: %,d đ\nBạn cần kiểm soát chi tiêu!</string>
+
+    <string name="view_report">Xem báo cáo</string>
+    <string name="close">Đóng</string>
+
+    <!-- 90% Alert -->
+    <string name="alert_budget">⚠ Cảnh báo ngân sách</string>
+    <string name="alert_warning_90">Bạn đã dùng %d%% ngân sách tháng.\nHãy kiểm soát chi tiêu nhé!</string>
+    <string name="later">Để sau</string>
+
+    <!-- List -->
+    <string name="no_transaction">Chưa có giao dịch</string>
+    <string name="change_password">Đổi mật khẩu</string>
+
+    <string name="error_fill_all">Vui lòng nhập đầy đủ thông tin</string>
+    <string name="error_password_mismatch">Mật khẩu không trùng khớp</string>
+    <string name="error_email_exists">Email đã tồn tại!</string>
+
+    <!-- Array câu hỏi -->
+    <string-array name="security_questions">
+        <item>Tên thú cưng của bạn?</item>
+        <item>Trường cấp 3 của bạn?</item>
+        <item>Món ăn bạn thích?</item>
+    </string-array>
+
+    <string name="no_data_month">Không có dữ liệu tháng này</string>
+
+    <string name="summary_text">
+        Danh mục tốn nhất: %1$s\n
+        Tổng giao dịch: %2$d\n
+        Trung bình/ngày: %3$s đ
+    </string>
+
+    <string name="category_chart_label">Danh mục</string>
+    <string name="daily_spending_label">Chi tiêu theo ngày</string>
+
+    <!-- Settings -->
+    <string name="logged_out">Đã đăng xuất</string>
+
+    <string name="delete_all_title">Xóa toàn bộ dữ liệu?</string>
+    <string name="delete_all_message">Bạn chắc chắn muốn xóa toàn bộ chi tiêu? Hành động không thể hoàn tác.</string>
+    <string name="deleted_all_done">Đã xóa toàn bộ chi tiêu</string>
+    <string name="total_month">Tháng %1$d/%2$d · Tổng: %3$s đ</string>
+
+    <string name="date_label">Ngày: %1$s</string>
+
+    <string name="fill_all_fields">Vui lòng nhập đầy đủ!</string>
+    <string name="update_success">Đã cập nhật!</string>
+    <string name="update_failed">Cập nhật thất bại!</string>
+    <string name="delete_success">Đã xóa!</string>
+    <string name="delete_failed">Xóa thất bại!</string>
+
+    <!-- Alias để không lỗi Java -->
+    <string name="food">@string/cat_food</string>
+    <string name="entertainment">@string/cat_entertain</string>
+    <string name="study">@string/cat_study</string>
+    <string name="transport">@string/cat_move</string>
+    <string name="shopping">@string/cat_shop</string>
+    <string name="others">@string/cat_other</string>
+
+    <string name="confirm_new_password">Nhập lại mật khẩu mới</string>
+    <string name="filter_all">Tất cả</string>
+
+    <!-- Notification titles -->
+    <string name="noti_title_budget_warning">Cảnh báo ngân sách!</string>
+    <string name="noti_title_budget_high">Ngân sách sắp đầy</string>
+
+    <!-- NOTIFICATIONS (NEW + CLEAN + NO DUPLICATES) -->
+    <string name="noti_title_remind">Nhắc nhở chi tiêu</string>
+    <string name="noti_text_no_expense">Bạn chưa ghi chép chi tiêu hôm nay</string>
+
+    <string name="noti_days_msg">Bạn đã %1$d ngày không ghi chi tiêu</string>
+    <string name="noti_text_record_now">Ghi chép ngay để theo dõi chi tiêu tốt hơn!</string>
+
+    <string name="noti_budget_90_title">Ngân sách sắp hết!</string>
+    <string name="noti_budget_90_text">Bạn đã dùng hơn 90% ngân sách tháng.</string>
+
+    <string name="noti_budget_70_title">Cảnh báo chi tiêu</string>
+    <string name="noti_budget_70_text">Bạn đã dùng hơn 70% ngân sách.</string>
+
+    <string-array name="filter_categories">
+        <item>Tất cả</item>
+        <item>Ăn uống</item>
+        <item>Di chuyển</item>
+        <item>Mua sắm</item>
+        <item>Phụ cấp</item>
+        <item>Tiền lãi</item>
+        <item>Khác</item>
+    </string-array>
+    <string name="filter_label">Lọc:</string>
+    <string-array name="months_list">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string name="report_total_month_placeholder">Tổng chi tháng này: 0 đ</string>
+    <string name="report_category_ratio">Tỷ lệ theo danh mục</string>
+    <string name="report_daily_spending">Chi tiêu theo ngày</string>
+    <string name="report_loading">Đang tải dữ liệu...</string>
+
+    <!-- Forgot password extra messages -->
+    <string name="check_email_safe_message">
+        Nếu email tồn tại, hướng dẫn sẽ hiển thị bên dưới.
+    </string>
+    <string name="too_many_attempts">
+        Bạn đã thử sai quá nhiều lần! Tạm khóa trong 30 giây.
+    </string>
+    <string name="locked_message">
+        Tài khoản tạm khóa trong %1$d giây.
+    </string>
+
+
+
+    <string name="total_income">Thu vào: %,d đ</string>
+    <string name="total_expense">Đã tiêu: %,d đ</string>
+    <string name="total_balance">Còn lại: %,d đ</string>
+    <string name="main_month_summary">Tháng %1$s · Số dư</string>
+
+</resources>

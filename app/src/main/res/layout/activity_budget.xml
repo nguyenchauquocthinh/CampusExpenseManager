@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F7"
+    android:padding="26dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 🌸 TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/budget_title"
+            android:textColor="#E91E63"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:gravity="center"
+            android:layout_marginBottom="26dp"
+            android:shadowColor="#FFB7CE"
+            android:shadowRadius="14"
+            android:shadowDx="0"
+            android:shadowDy="0"/>
+
+        <!-- 🌸 INPUT -->
+        <EditText
+            android:id="@+id/edtBudget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/budget_hint"
+            android:inputType="number"
+            android:background="@drawable/bg_settings_card"
+            android:padding="16dp"
+            android:textColor="#D81B60"
+            android:textSize="16sp"
+            android:textColorHint="#A77A8C"/>
+
+        <!-- 🌸 SAVE BUTTON -->
+        <Button
+            android:id="@+id/btnSaveBudget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/budget_save"
+            android:textAllCaps="false"
+            android:layout_marginTop="26dp"
+            android:backgroundTint="#F06292"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:padding="14dp"
+            android:elevation="6dp"/>
+    </LinearLayout>
+</ScrollView>

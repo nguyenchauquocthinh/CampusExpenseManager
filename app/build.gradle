@@ -1,0 +1,54 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.example.campusexpensemanager'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.example.campusexpensemanager"
+        minSdk 29
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        // Cho phép WorkManager chạy tốt (nếu bạn dùng sau)
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+
+    // ===== CORE =====
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+
+    // ===== NOTIFICATION =====
+    implementation 'androidx.core:core-ktx:1.12.0'
+
+    // ===== WORKMANAGER (dành cho Smart Reminder sau này) =====
+    implementation "androidx.work:work-runtime:2.9.0"
+
+    // ===== BIỂU ĐỒ =====
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+
+    // ===== TEST =====
+    testImplementation libs.junit
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.espresso.core
+}
